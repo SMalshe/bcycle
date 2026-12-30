@@ -1,0 +1,11 @@
+[project]
+name = "bcycle-api"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = ["fastapi", "httpx", "numpy", "scikit-learn==1.10.0", "psycopg[binary]", "vercel-schedules", "tzdata"]
+
+[dependency-groups]
+dev = ["pytest", "uvicorn"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

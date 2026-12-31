@@ -1,0 +1,1456 @@
+{
+ "time": 1789509600,
+ "stations": [
+  {
+   "station_id": "bcycle_madison_1874",
+   "name": "Wisconsin & E. Mifflin",
+   "lat": 43.07571,
+   "lon": -89.38527
+  },
+  {
+   "station_id": "bcycle_madison_1878",
+   "name": "N. Webster & E. Mifflin",
+   "lat": 43.07734,
+   "lon": -89.38355
+  },
+  {
+   "station_id": "bcycle_madison_1880",
+   "name": "MLK & Main St.",
+   "lat": 43.0738,
+   "lon": -89.38295
+  },
+  {
+   "station_id": "bcycle_madison_1881",
+   "name": "E. Gorham & N. Brearly",
+   "lat": 43.08634,
+   "lon": -89.37546
+  },
+  {
+   "station_id": "bcycle_madison_1882",
+   "name": "W. Wilson & MLK",
+   "lat": 43.07244,
+   "lon": -89.38165
+  },
+  {
+   "station_id": "bcycle_madison_1885",
+   "name": "N. Park & Spring St.",
+   "lat": 43.06962,
+   "lon": -89.40127
+  },
+  {
+   "station_id": "bcycle_madison_1886",
+   "name": "S. Breese @ Camp Randall",
+   "lat": 43.06765,
+   "lon": -89.41408
+  },
+  {
+   "station_id": "bcycle_madison_1887",
+   "name": "John Nolen & Law Park",
+   "lat": 43.07549,
+   "lon": -89.37549
+  },
+  {
+   "station_id": "bcycle_madison_1888",
+   "name": "Memorial Union",
+   "lat": 43.07702,
+   "lon": -89.40053
+  },
+  {
+   "station_id": "bcycle_madison_1889",
+   "name": "W. Washington & Regent St.  ",
+   "lat": 43.06732,
+   "lon": -89.39433
+  },
+  {
+   "station_id": "bcycle_madison_1890",
+   "name": "Hawthorne Ct & State Street",
+   "lat": 43.07476,
+   "lon": -89.3966
+  },
+  {
+   "station_id": "bcycle_madison_1891",
+   "name": "E. Gorham @ James Madison Park",
+   "lat": 43.08056,
+   "lon": -89.38357
+  },
+  {
+   "station_id": "bcycle_madison_1892",
+   "name": "W. Gilman @ Peace Park",
+   "lat": 43.07531,
+   "lon": -89.39258
+  },
+  {
+   "station_id": "bcycle_madison_1893",
+   "name": "N. Shore @ Brittingham Park",
+   "lat": 43.06511,
+   "lon": -89.38885
+  },
+  {
+   "station_id": "bcycle_madison_1897",
+   "name": "Eastwood & Division",
+   "lat": 43.09245,
+   "lon": -89.35138
+  },
+  {
+   "station_id": "bcycle_madison_1898",
+   "name": "Vilas Park @ Arboretum",
+   "lat": 43.05713,
+   "lon": -89.40417
+  },
+  {
+   "station_id": "bcycle_madison_1903",
+   "name": "Olbrich Gardens",
+   "lat": 43.09299,
+   "lon": -89.33673
+  },
+  {
+   "station_id": "bcycle_madison_1904",
+   "name": "N. Thornton @ Tenney Park",
+   "lat": 43.09226,
+   "lon": -89.36612
+  },
+  {
+   "station_id": "bcycle_madison_1906",
+   "name": "Lakeshore @ Dejope",
+   "lat": 43.07754,
+   "lon": -89.41631
+  },
+  {
+   "station_id": "bcycle_madison_1907",
+   "name": "Observatory Dr. @ School of Nursing - Cooper Hall",
+   "lat": 43.0773,
+   "lon": -89.42725
+  },
+  {
+   "station_id": "bcycle_madison_1908",
+   "name": "Union South",
+   "lat": 43.07214,
+   "lon": -89.40804
+  },
+  {
+   "station_id": "bcycle_madison_1912",
+   "name": "S. Few & Williamson",
+   "lat": 43.08336,
+   "lon": -89.36456
+  },
+  {
+   "station_id": "bcycle_madison_1913",
+   "name": "University St. & Charter St. ",
+   "lat": 43.07355,
+   "lon": -89.40635
+  },
+  {
+   "station_id": "bcycle_madison_2072",
+   "name": "Langdon St. & N. Lake St.",
+   "lat": 43.07576,
+   "lon": -89.39686
+  },
+  {
+   "station_id": "bcycle_madison_2124",
+   "name": "Williamson St & Jenifer St",
+   "lat": 43.07706,
+   "lon": -89.37287
+  },
+  {
+   "station_id": "bcycle_madison_2133",
+   "name": "Marriott Hotel at John Nolen Dr.",
+   "lat": 43.04764,
+   "lon": -89.3744
+  },
+  {
+   "station_id": "bcycle_madison_2146",
+   "name": "University & Bassett",
+   "lat": 43.07329,
+   "lon": -89.39418
+  },
+  {
+   "station_id": "bcycle_madison_2147",
+   "name": "Monroe & Harrison",
+   "lat": 43.06479,
+   "lon": -89.41757
+  },
+  {
+   "station_id": "bcycle_madison_2148",
+   "name": "Monroe & Knickerbocker",
+   "lat": 43.05711,
+   "lon": -89.42874
+  },
+  {
+   "station_id": "bcycle_madison_2394",
+   "name": "W. Mifflin @ Central Library",
+   "lat": 43.07369,
+   "lon": -89.38778
+  },
+  {
+   "station_id": "bcycle_madison_2554",
+   "name": "UW Credit Union",
+   "lat": 43.07665,
+   "lon": -89.45083
+  },
+  {
+   "station_id": "bcycle_madison_2556",
+   "name": "UW Children's Hospital ",
+   "lat": 43.07637,
+   "lon": -89.43382
+  },
+  {
+   "station_id": "bcycle_madison_2557",
+   "name": "UW Digestive Health Center",
+   "lat": 43.0759,
+   "lon": -89.46951
+  },
+  {
+   "station_id": "bcycle_madison_2672",
+   "name": "University Station Clinic",
+   "lat": 43.07636,
+   "lon": -89.43853
+  },
+  {
+   "station_id": "bcycle_madison_3313",
+   "name": "Madison College - Truax Campus",
+   "lat": 43.12127,
+   "lon": -89.33071
+  },
+  {
+   "station_id": "bcycle_madison_3694",
+   "name": "Ian's Pizza on State",
+   "lat": 43.07499,
+   "lon": -89.38681
+  },
+  {
+   "station_id": "bcycle_madison_3696",
+   "name": "Library Mall",
+   "lat": 43.07487,
+   "lon": -89.39955
+  },
+  {
+   "station_id": "bcycle_madison_3725",
+   "name": "Olbrich Biergarten",
+   "lat": 43.08809,
+   "lon": -89.33017
+  },
+  {
+   "station_id": "bcycle_madison_3759",
+   "name": "S. Hamilton & S. Carroll St.",
+   "lat": 43.07295,
+   "lon": -89.3841
+  },
+  {
+   "station_id": "bcycle_madison_3780",
+   "name": "E. Washington & N. Webster",
+   "lat": 43.07605,
+   "lon": -89.38251
+  },
+  {
+   "station_id": "bcycle_madison_3889",
+   "name": "Goodman Community Center",
+   "lat": 43.0963,
+   "lon": -89.34363
+  },
+  {
+   "station_id": "bcycle_madison_4501",
+   "name": "South Livingston Garage ",
+   "lat": 43.08005,
+   "lon": -89.37374
+  },
+  {
+   "station_id": "bcycle_madison_4503",
+   "name": "N. Lake @ University Ave",
+   "lat": 43.073,
+   "lon": -89.39727
+  },
+  {
+   "station_id": "bcycle_madison_4551",
+   "name": "The Marling on E Wash",
+   "lat": 43.09034,
+   "lon": -89.36153
+  },
+  {
+   "station_id": "bcycle_madison_4570",
+   "name": "Madison BCycle Shop Station",
+   "lat": 43.09688,
+   "lon": -89.35965
+  },
+  {
+   "station_id": "bcycle_madison_4588",
+   "name": "Eagle Heights & Lake Mendota Dr.",
+   "lat": 43.08635,
+   "lon": -89.43392
+  },
+  {
+   "station_id": "bcycle_madison_4602",
+   "name": "Babcock Dr. & Observatory",
+   "lat": 43.07631,
+   "lon": -89.4124
+  },
+  {
+   "station_id": "bcycle_madison_4609",
+   "name": "Madison College - Goodman South Campus",
+   "lat": 43.03804,
+   "lon": -89.39552
+  },
+  {
+   "station_id": "bcycle_madison_4659",
+   "name": "N. Paterson and E. Mifflin",
+   "lat": 43.08315,
+   "lon": -89.37429
+  },
+  {
+   "station_id": "bcycle_madison_4664",
+   "name": "Capital City Trail at Garver Feed Mill",
+   "lat": 43.09463,
+   "lon": -89.33508
+  },
+  {
+   "station_id": "bcycle_madison_4929",
+   "name": "W. Johnson & E. Campus Mall",
+   "lat": 43.07221,
+   "lon": -89.39927
+  },
+  {
+   "station_id": "bcycle_madison_4944",
+   "name": "City of Monona @ Grand Crossing ",
+   "lat": 43.04836,
+   "lon": -89.33738
+  },
+  {
+   "station_id": "bcycle_madison_4946",
+   "name": "City of Monona @ Schluter Park",
+   "lat": 43.07203,
+   "lon": -89.33381
+  },
+  {
+   "station_id": "bcycle_madison_4975",
+   "name": "Cottage Grove Rd @ Pinney Library ",
+   "lat": 43.08424,
+   "lon": -89.3175
+  },
+  {
+   "station_id": "bcycle_madison_6026",
+   "name": "N. Mills St. & Clymer Pl.",
+   "lat": 43.0716,
+   "lon": -89.40402
+  },
+  {
+   "station_id": "bcycle_madison_6031",
+   "name": "East Washington & North Paterson",
+   "lat": 43.08256,
+   "lon": -89.37349
+  },
+  {
+   "station_id": "bcycle_madison_7047",
+   "name": "N. Fairchild & State. St.",
+   "lat": 43.07459,
+   "lon": -89.38806
+  },
+  {
+   "station_id": "bcycle_madison_7048",
+   "name": "University Bay Dr. @ Picnic Point",
+   "lat": 43.08438,
+   "lon": -89.42875
+  },
+  {
+   "station_id": "bcycle_madison_7052",
+   "name": "Wisconsin Foundation & Alumni Association",
+   "lat": 43.07359,
+   "lon": -89.41718
+  },
+  {
+   "station_id": "bcycle_madison_7072",
+   "name": "Wisconsin Alumni Research Foundation",
+   "lat": 43.0765,
+   "lon": -89.42577
+  },
+  {
+   "station_id": "bcycle_madison_7196",
+   "name": "Village of McFarland @ McDaniel Park",
+   "lat": 43.02708,
+   "lon": -89.30785
+  },
+  {
+   "station_id": "bcycle_madison_7199",
+   "name": "W. Dayton & N. Lake",
+   "lat": 43.07097,
+   "lon": -89.39761
+  },
+  {
+   "station_id": "bcycle_madison_7200",
+   "name": "Observatory Dr. @ Bascom Hall",
+   "lat": 43.07582,
+   "lon": -89.40365
+  },
+  {
+   "station_id": "bcycle_madison_7201",
+   "name": "Observatory Dr. & N. Charter",
+   "lat": 43.0761,
+   "lon": -89.40616
+  },
+  {
+   "station_id": "bcycle_madison_7276",
+   "name": "Madison College - Commercial Avenue",
+   "lat": 43.10646,
+   "lon": -89.35568
+  },
+  {
+   "station_id": "bcycle_madison_7356",
+   "name": "East Washington & Ingersoll St",
+   "lat": 43.08453,
+   "lon": -89.36927
+  },
+  {
+   "station_id": "bcycle_madison_7362",
+   "name": "The Limerick",
+   "lat": 43.00208,
+   "lon": -89.39409
+  },
+  {
+   "station_id": "bcycle_madison_7363",
+   "name": "Terravessa",
+   "lat": 43.01173,
+   "lon": -89.37183
+  },
+  {
+   "station_id": "bcycle_madison_7364",
+   "name": "McKee Farms",
+   "lat": 43.0129,
+   "lon": -89.43168
+  },
+  {
+   "station_id": "bcycle_madison_7366",
+   "name": "Wyndham Hotel @ Hatchery Hill",
+   "lat": 43.01609,
+   "lon": -89.4247
+  },
+  {
+   "station_id": "bcycle_madison_7367",
+   "name": "Oak Bank",
+   "lat": 43.015,
+   "lon": -89.45722
+  },
+  {
+   "station_id": "bcycle_madison_7368",
+   "name": "Fitchburg Chamber @ Agora",
+   "lat": 43.00524,
+   "lon": -89.42296
+  },
+  {
+   "station_id": "bcycle_madison_7369",
+   "name": "Hatchery Hill Park",
+   "lat": 43.02014,
+   "lon": -89.42075
+  },
+  {
+   "station_id": "bcycle_madison_7370",
+   "name": "Ohio Ave @ Capital City Bike Trail",
+   "lat": 43.09423,
+   "lon": -89.34747
+  },
+  {
+   "station_id": "bcycle_madison_7371",
+   "name": "Sequoya Library",
+   "lat": 43.05371,
+   "lon": -89.45091
+  },
+  {
+   "station_id": "bcycle_madison_7372",
+   "name": "Shorewood Hills",
+   "lat": 43.07775,
+   "lon": -89.44364
+  },
+  {
+   "station_id": "bcycle_madison_7373",
+   "name": "Lake Edge Center ",
+   "lat": 43.0794,
+   "lon": -89.32357
+  },
+  {
+   "station_id": "bcycle_madison_7620",
+   "name": "The Bakke Center",
+   "lat": 43.0765,
+   "lon": -89.41867
+  },
+  {
+   "station_id": "bcycle_madison_7629",
+   "name": "The Village on Park",
+   "lat": 43.04097,
+   "lon": -89.3951
+  },
+  {
+   "station_id": "bcycle_madison_7630",
+   "name": "Beld Street @ Wingra Creek Path",
+   "lat": 43.04901,
+   "lon": -89.39256
+  },
+  {
+   "station_id": "bcycle_madison_7631",
+   "name": "Aberg Ave @ Shopko Drive",
+   "lat": 43.11156,
+   "lon": -89.34736
+  },
+  {
+   "station_id": "bcycle_madison_7635",
+   "name": "Boys and Girls Club @ Allied Drive",
+   "lat": 43.02858,
+   "lon": -89.45805
+  },
+  {
+   "station_id": "bcycle_madison_7638",
+   "name": "The McKenzie Center",
+   "lat": 43.02197,
+   "lon": -89.46919
+  },
+  {
+   "station_id": "bcycle_madison_7640",
+   "name": "Fitchburg Library",
+   "lat": 43.0014,
+   "lon": -89.42527
+  },
+  {
+   "station_id": "bcycle_madison_7656",
+   "name": "Swan Creek Park",
+   "lat": 43.00655,
+   "lon": -89.39946
+  },
+  {
+   "station_id": "bcycle_madison_7657",
+   "name": "Fitchburg Senior Center",
+   "lat": 43.00267,
+   "lon": -89.42337
+  },
+  {
+   "station_id": "bcycle_madison_7659",
+   "name": "McGaw Park",
+   "lat": 42.99692,
+   "lon": -89.40642
+  },
+  {
+   "station_id": "bcycle_madison_7662",
+   "name": "Dawley Bike Hub @ Cap City Trail",
+   "lat": 43.02044,
+   "lon": -89.45321
+  },
+  {
+   "station_id": "bcycle_madison_7665",
+   "name": "Fitchburg Community Center",
+   "lat": 43.00202,
+   "lon": -89.42373
+  },
+  {
+   "station_id": "bcycle_madison_7666",
+   "name": "Goodman Pool",
+   "lat": 43.05309,
+   "lon": -89.38725
+  },
+  {
+   "station_id": "bcycle_madison_7668",
+   "name": "Sherman & Trailsway ",
+   "lat": 43.1262,
+   "lon": -89.3641
+  },
+  {
+   "station_id": "bcycle_madison_7718",
+   "name": "S. Mills and Mound",
+   "lat": 43.06526,
+   "lon": -89.404
+  },
+  {
+   "station_id": "bcycle_madison_7723",
+   "name": "Mallards Stadium @ Warner Park",
+   "lat": 43.12989,
+   "lon": -89.36635
+  },
+  {
+   "station_id": "bcycle_madison_7776",
+   "name": "Madison Yards",
+   "lat": 43.07406,
+   "lon": -89.45934
+  },
+  {
+   "station_id": "bcycle_madison_7780",
+   "name": "E. Johnson St. and Pennsylvania Ave ",
+   "lat": 43.09645,
+   "lon": -89.35972
+  },
+  {
+   "station_id": "bcycle_madison_7788",
+   "name": "Traceway Drive",
+   "lat": 43.02539,
+   "lon": -89.41746
+  },
+  {
+   "station_id": "bcycle_madison_7789",
+   "name": "Anton Dr. and Williamsburg Way",
+   "lat": 43.02453,
+   "lon": -89.47017
+  },
+  {
+   "station_id": "bcycle_madison_7791",
+   "name": "Novation Pkwy at Rimrock Rd.",
+   "lat": 43.03592,
+   "lon": -89.38147
+  },
+  {
+   "station_id": "bcycle_madison_7797",
+   "name": "Olin Park @ E. Lakeside St.",
+   "lat": 43.05595,
+   "lon": -89.38085
+  },
+  {
+   "station_id": "bcycle_madison_7798",
+   "name": "Sayle St. and Van Duesen St.",
+   "lat": 43.05439,
+   "lon": -89.38135
+  },
+  {
+   "station_id": "bcycle_madison_7801",
+   "name": "Broadway Lofts Monona ",
+   "lat": 43.04785,
+   "lon": -89.31282
+  },
+  {
+   "station_id": "bcycle_madison_7819",
+   "name": "Kelly Station Apartments ",
+   "lat": 43.09976,
+   "lon": -89.35002
+  },
+  {
+   "station_id": "bcycle_madison_7820",
+   "name": "517 W. Main St.",
+   "lat": 43.06873,
+   "lon": -89.39029
+  },
+  {
+   "station_id": "bcycle_madison_7821",
+   "name": "Aberg Ave at Dane County Jobs Center",
+   "lat": 43.11413,
+   "lon": -89.36154
+  },
+  {
+   "station_id": "bcycle_madison_8841",
+   "name": "UW Arboretum Visitor's Center",
+   "lat": 43.04092,
+   "lon": -89.43101
+  },
+  {
+   "station_id": "bcycle_madison_8855",
+   "name": "McKee Farms Park, South",
+   "lat": 43.00801,
+   "lon": -89.43531
+  },
+  {
+   "station_id": "bcycle_madison_8859",
+   "name": "Staybridge Suites at Hardrock Road",
+   "lat": 43.01189,
+   "lon": -89.47831
+  },
+  {
+   "station_id": "bcycle_madison_8861",
+   "name": "Huegel - Jamestown Park",
+   "lat": 43.02366,
+   "lon": -89.48337
+  },
+  {
+   "station_id": "bcycle_madison_8866",
+   "name": "Rusty Bee Lounge at E. Cheryl Parkway",
+   "lat": 43.00743,
+   "lon": -89.39349
+  },
+  {
+   "station_id": "bcycle_madison_8976",
+   "name": "Madison Public Market @ First St.",
+   "lat": 43.09378,
+   "lon": -89.36185
+  },
+  {
+   "station_id": "bcycle_madison_8977",
+   "name": "Bartillon Dr. Men's Shelter",
+   "lat": 43.12386,
+   "lon": -89.32425
+  },
+  {
+   "station_id": "bcycle_madison_9035",
+   "name": "Brittingham Tennis Courts",
+   "lat": 43.06738,
+   "lon": -89.38687
+  }
+ ],
+ "status": [
+  {
+   "station_id": "bcycle_madison_7801",
+   "num_bikes_available": 2,
+   "num_docks_available": 3,
+   "is_installed": 1,
+   "is_renting": 0
+  },
+  {
+   "station_id": "bcycle_madison_7364",
+   "num_bikes_available": 4,
+   "num_docks_available": 4,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_7723",
+   "num_bikes_available": 3,
+   "num_docks_available": 7,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_8861",
+   "num_bikes_available": 2,
+   "num_docks_available": 4,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_8859",
+   "num_bikes_available": 2,
+   "num_docks_available": 4,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_8866",
+   "num_bikes_available": 1,
+   "num_docks_available": 5,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_8977",
+   "num_bikes_available": 4,
+   "num_docks_available": 2,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_7656",
+   "num_bikes_available": 4,
+   "num_docks_available": 4,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_4609",
+   "num_bikes_available": 2,
+   "num_docks_available": 7,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_7657",
+   "num_bikes_available": 1,
+   "num_docks_available": 3,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_7666",
+   "num_bikes_available": 4,
+   "num_docks_available": 3,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_7797",
+   "num_bikes_available": 4,
+   "num_docks_available": 4,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_7370",
+   "num_bikes_available": 1,
+   "num_docks_available": 3,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_7798",
+   "num_bikes_available": 4,
+   "num_docks_available": 2,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_7371",
+   "num_bikes_available": 4,
+   "num_docks_available": 4,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_7662",
+   "num_bikes_available": 1,
+   "num_docks_available": 4,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_7276",
+   "num_bikes_available": 2,
+   "num_docks_available": 7,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_7791",
+   "num_bikes_available": 4,
+   "num_docks_available": 4,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_8841",
+   "num_bikes_available": 6,
+   "num_docks_available": 6,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_3725",
+   "num_bikes_available": 3,
+   "num_docks_available": 8,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_7821",
+   "num_bikes_available": 6,
+   "num_docks_available": 2,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_7356",
+   "num_bikes_available": 4,
+   "num_docks_available": 5,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_7638",
+   "num_bikes_available": 1,
+   "num_docks_available": 5,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_7668",
+   "num_bikes_available": 3,
+   "num_docks_available": 7,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_7665",
+   "num_bikes_available": 1,
+   "num_docks_available": 2,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_8976",
+   "num_bikes_available": 3,
+   "num_docks_available": 4,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_7363",
+   "num_bikes_available": 3,
+   "num_docks_available": 6,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_7640",
+   "num_bikes_available": 5,
+   "num_docks_available": 3,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_7362",
+   "num_bikes_available": 4,
+   "num_docks_available": 5,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_2672",
+   "num_bikes_available": 0,
+   "num_docks_available": 9,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_7659",
+   "num_bikes_available": 1,
+   "num_docks_available": 11,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_7373",
+   "num_bikes_available": 2,
+   "num_docks_available": 3,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_1904",
+   "num_bikes_available": 8,
+   "num_docks_available": 9,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_7780",
+   "num_bikes_available": 3,
+   "num_docks_available": 3,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_7788",
+   "num_bikes_available": 2,
+   "num_docks_available": 4,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_4551",
+   "num_bikes_available": 3,
+   "num_docks_available": 8,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_7635",
+   "num_bikes_available": 3,
+   "num_docks_available": 3,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_9035",
+   "num_bikes_available": 0,
+   "num_docks_available": 5,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_7369",
+   "num_bikes_available": 1,
+   "num_docks_available": 5,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_4975",
+   "num_bikes_available": 4,
+   "num_docks_available": 3,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_7047",
+   "num_bikes_available": 0,
+   "num_docks_available": 8,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_8855",
+   "num_bikes_available": 3,
+   "num_docks_available": 3,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_1903",
+   "num_bikes_available": 8,
+   "num_docks_available": 3,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_7776",
+   "num_bikes_available": 2,
+   "num_docks_available": 3,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_7200",
+   "num_bikes_available": 0,
+   "num_docks_available": 8,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_6031",
+   "num_bikes_available": 1,
+   "num_docks_available": 5,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_4501",
+   "num_bikes_available": 5,
+   "num_docks_available": 8,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_2394",
+   "num_bikes_available": 4,
+   "num_docks_available": 3,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_3694",
+   "num_bikes_available": 0,
+   "num_docks_available": 9,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_4659",
+   "num_bikes_available": 5,
+   "num_docks_available": 1,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_1912",
+   "num_bikes_available": 5,
+   "num_docks_available": 2,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_7368",
+   "num_bikes_available": 3,
+   "num_docks_available": 5,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_7372",
+   "num_bikes_available": 1,
+   "num_docks_available": 7,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_4944",
+   "num_bikes_available": 0,
+   "num_docks_available": 12,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_7196",
+   "num_bikes_available": 3,
+   "num_docks_available": 6,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_1882",
+   "num_bikes_available": 0,
+   "num_docks_available": 15,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_2557",
+   "num_bikes_available": 6,
+   "num_docks_available": 9,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_7366",
+   "num_bikes_available": 3,
+   "num_docks_available": 5,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_1878",
+   "num_bikes_available": 3,
+   "num_docks_available": 8,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_7631",
+   "num_bikes_available": 6,
+   "num_docks_available": 1,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_7048",
+   "num_bikes_available": 4,
+   "num_docks_available": 4,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_2147",
+   "num_bikes_available": 8,
+   "num_docks_available": 4,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_4503",
+   "num_bikes_available": 0,
+   "num_docks_available": 17,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_1880",
+   "num_bikes_available": 0,
+   "num_docks_available": 4,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_7820",
+   "num_bikes_available": 3,
+   "num_docks_available": 2,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_3759",
+   "num_bikes_available": 5,
+   "num_docks_available": 2,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_1898",
+   "num_bikes_available": 8,
+   "num_docks_available": 6,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_7789",
+   "num_bikes_available": 5,
+   "num_docks_available": 4,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_4664",
+   "num_bikes_available": 8,
+   "num_docks_available": 3,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_1881",
+   "num_bikes_available": 6,
+   "num_docks_available": 3,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_7630",
+   "num_bikes_available": 5,
+   "num_docks_available": 1,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_1887",
+   "num_bikes_available": 3,
+   "num_docks_available": 7,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_1893",
+   "num_bikes_available": 2,
+   "num_docks_available": 7,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_7718",
+   "num_bikes_available": 6,
+   "num_docks_available": 0,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_1874",
+   "num_bikes_available": 1,
+   "num_docks_available": 8,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_7201",
+   "num_bikes_available": 0,
+   "num_docks_available": 8,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_7819",
+   "num_bikes_available": 5,
+   "num_docks_available": 4,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_2148",
+   "num_bikes_available": 4,
+   "num_docks_available": 11,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_6026",
+   "num_bikes_available": 0,
+   "num_docks_available": 8,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_1907",
+   "num_bikes_available": 1,
+   "num_docks_available": 21,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_4946",
+   "num_bikes_available": 4,
+   "num_docks_available": 6,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_7072",
+   "num_bikes_available": 3,
+   "num_docks_available": 5,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_7367",
+   "num_bikes_available": 1,
+   "num_docks_available": 7,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_3313",
+   "num_bikes_available": 4,
+   "num_docks_available": 10,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_1908",
+   "num_bikes_available": 0,
+   "num_docks_available": 22,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_1886",
+   "num_bikes_available": 4,
+   "num_docks_available": 9,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_1897",
+   "num_bikes_available": 6,
+   "num_docks_available": 9,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_7620",
+   "num_bikes_available": 5,
+   "num_docks_available": 11,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_2556",
+   "num_bikes_available": 3,
+   "num_docks_available": 9,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_1889",
+   "num_bikes_available": 5,
+   "num_docks_available": 12,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_3780",
+   "num_bikes_available": 3,
+   "num_docks_available": 6,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_1890",
+   "num_bikes_available": 2,
+   "num_docks_available": 7,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_3696",
+   "num_bikes_available": 1,
+   "num_docks_available": 10,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_3889",
+   "num_bikes_available": 6,
+   "num_docks_available": 5,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_2146",
+   "num_bikes_available": 2,
+   "num_docks_available": 7,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_1888",
+   "num_bikes_available": 1,
+   "num_docks_available": 16,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_1892",
+   "num_bikes_available": 7,
+   "num_docks_available": 2,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_1885",
+   "num_bikes_available": 1,
+   "num_docks_available": 16,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_2554",
+   "num_bikes_available": 4,
+   "num_docks_available": 5,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_7052",
+   "num_bikes_available": 8,
+   "num_docks_available": 6,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_4602",
+   "num_bikes_available": 2,
+   "num_docks_available": 6,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_1913",
+   "num_bikes_available": 2,
+   "num_docks_available": 21,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_7629",
+   "num_bikes_available": 4,
+   "num_docks_available": 4,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_1891",
+   "num_bikes_available": 3,
+   "num_docks_available": 20,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_4588",
+   "num_bikes_available": 7,
+   "num_docks_available": 1,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_2133",
+   "num_bikes_available": 6,
+   "num_docks_available": 9,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_2072",
+   "num_bikes_available": 1,
+   "num_docks_available": 7,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_2124",
+   "num_bikes_available": 7,
+   "num_docks_available": 4,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_7199",
+   "num_bikes_available": 2,
+   "num_docks_available": 5,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_1906",
+   "num_bikes_available": 3,
+   "num_docks_available": 13,
+   "is_installed": 1,
+   "is_renting": 1
+  },
+  {
+   "station_id": "bcycle_madison_4929",
+   "num_bikes_available": 2,
+   "num_docks_available": 6,
+   "is_installed": 1,
+   "is_renting": 1
+  }
+ ]
+}

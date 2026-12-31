@@ -1,0 +1,55 @@
+{
+ "period": "June 2026 to August 2026",
+ "bands": [
+  {
+   "said": 0.035,
+   "happened": 0.064,
+   "rows": 7211.0
+  },
+  {
+   "said": 0.146,
+   "happened": 0.186,
+   "rows": 2183.0
+  },
+  {
+   "said": 0.247,
+   "happened": 0.286,
+   "rows": 1295.0
+  },
+  {
+   "said": 0.341,
+   "happened": 0.362,
+   "rows": 815.0
+  },
+  {
+   "said": 0.453,
+   "happened": 0.43,
+   "rows": 556.0
+  },
+  {
+   "said": 0.547,
+   "happened": 0.521,
+   "rows": 474.0
+  },
+  {
+   "said": 0.655,
+   "happened": 0.496,
+   "rows": 484.0
+  },
+  {
+   "said": 0.747,
+   "happened": 0.736,
+   "rows": 594.0
+  },
+  {
+   "said": 0.864,
+   "happened": 0.855,
+   "rows": 4138.0
+  },
+  {
+   "said": 0.997,
+   "happened": 0.996,
+   "rows": 482250.0
+  }
+ ]
+}
